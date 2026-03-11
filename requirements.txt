@@ -1,0 +1,7 @@
+streamlit
+pandas
+matplotlib
+wordcloud
+nltk
+scikit-learn
+gdown
